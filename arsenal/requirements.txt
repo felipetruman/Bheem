@@ -1,7 +1,7 @@
 mmh3==2.5.1
 jsbeautifier
-idna==2.9
-requests==2.23.0
+idna==3.15
+requests==2.33.0
 requests_file
 argparse
 jsbeautifier
